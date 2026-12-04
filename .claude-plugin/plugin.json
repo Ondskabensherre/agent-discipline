@@ -1,0 +1,8 @@
+{
+  "name": "agent-discipline",
+  "description": "Skills that keep Claude Code honest and relentless: no 'fixed' without proof, think before shipping, run until a condition is met, work while you're away, and never stop at 'impossible'.",
+  "version": "1.0.0",
+  "author": { "name": "Ondskabensherre" },
+  "homepage": "https://github.com/Ondskabensherre/agent-discipline",
+  "license": "MIT"
+}

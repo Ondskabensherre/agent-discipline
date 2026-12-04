@@ -1,0 +1,12 @@
+{
+  "name": "ondskabensherre",
+  "owner": { "name": "Ondskabensherre" },
+  "plugins": [
+    {
+      "name": "agent-discipline",
+      "description": "Skills that keep Claude Code honest and relentless: no 'fixed' without proof, think before shipping, run until a condition is met, work while you're away, and never stop at 'impossible'.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
