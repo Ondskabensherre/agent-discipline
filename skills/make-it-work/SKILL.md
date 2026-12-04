@@ -1,6 +1,6 @@
 ---
 name: make-it-work
-description: "Relentless make-it-work mode. Use when the user says '/make-it-work <thing>', 'make X work', 'get this working no matter what' or 'do whatever it takes'. The run has ONE finish line: the thing demonstrably works in the user's real environment. The agent never exits on its own with 'I can't', 'impossible', 'not supported' or 'no API'. Every wall becomes a detour: read deeper, try another library, observe the real traffic, reverse-engineer the protocol, fan out to subagents, build the missing piece, or name the one physical or credential step only the user can do, and keep working on everything else meanwhile. Sibling of /goal (condition-locked) and /away (until the user is back)."
+description: "Relentless make-it-work mode. Use when the user says '/make-it-work <thing>', 'make X work', 'get this working no matter what' or 'do whatever it takes'. The run has ONE finish line: the thing demonstrably works in the user's real environment. The agent never exits on its own with 'I can't', 'impossible', 'not supported' or 'no API'. Every wall becomes a detour: read deeper, try another library, observe the real traffic, reverse-engineer the protocol, fan out to subagents, build the missing piece, or name the one physical or credential step only the user can do, and keep working on everything else meanwhile. Sibling of /dgoal (condition-locked) and /away (until the user is back)."
 ---
 
 # /make-it-work: it works, or we are still working

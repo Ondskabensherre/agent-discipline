@@ -10,7 +10,7 @@ of that list was not "the code was wrong". It was "you said it was fixed, and it
 | [`never-say-fixed`](skills/never-say-fixed/SKILL.md) | "Fixed!" → "still broken" | No "fixed", "done" or "works" without a receipt from the screen the user looks at. A repeated "still" is a new symptom, never a retry. |
 | [`think-hard`](skills/think-hard/SKILL.md) | The first idea ships because it felt good | Predict the user's complaint, generate wide, kill hard, attack the survivor. Ends with an honest verdict: *I understand this now* (with what changed) or *that was a waste of tokens*. |
 | [`think-hard-lite`](skills/think-hard-lite/SKILL.md) | Same, in subagents | The same loop at 1/5 the tokens, plus an attacker mode that reviews another agent's draft without its context. |
-| [`goal`](skills/goal/SKILL.md) | "Done" means whatever the agent felt like | Locks a checkable finish line, works in committed milestones, and only exits when the check passes or you say stop. |
+| [`dgoal`](skills/dgoal/SKILL.md) | "Done" means whatever the agent felt like | Locks a checkable finish line, works in committed milestones, and only exits when the check passes or you say stop. |
 | [`away`](skills/away/SKILL.md) | You leave and the agent stops after 5 minutes | Keeps working while you're gone, survives session limits, and leaves a hand-off report that leads with what is still broken. |
 | [`make-it-work`](skills/make-it-work/SKILL.md) | "Unfortunately this isn't possible" | Bans giving up. Every wall is a rung on a ladder: read deeper, another path, observe, reverse-engineer, fan out, build it. Credentials and payments become a one-line hand-off, never an exit. |
 
@@ -38,7 +38,7 @@ cp -r agent-discipline/skills/never-say-fixed ~/.claude/skills/
   admit, so the agent has no reason to fake success.
 - **Guardrails when you're not watching.** The autonomous skills never push, publish, pay, delete shared state or
   touch credentials on their own. They queue it with a rollback and wait for you.
-- **Written for the next session.** Runs keep their state in small files (`.goal/`, `.away/`, `.make-it-work/`), so
+- **Written for the next session.** Runs keep their state in small files (`.dgoal/`, `.away/`, `.make-it-work/`), so
   a compaction or a crash does not lose the thread.
 
 ## Make them yours
